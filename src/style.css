@@ -13,4 +13,4 @@ html, body { width: 100%; height: 100%; height: 100dvh; margin: 0; overflow: hid
 .soon { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 4vmin; padding: calc(var(--t) + 16px) calc(var(--r) + 16px) calc(var(--b) + 16px) calc(var(--l) + 16px); }
 .lockup { width: min(80vw, 520px, 120vh); }
 .logo-art { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 10px 0 #0003); }
-.soon p { margin: 0; font: 900 italic clamp(22px, 5vmin, 36px) Barlow, sans-serif; color: #e8c24a; }
+.soon p { margin: 0; font: 900 italic clamp(22px, 5vmin, 36px) Barlow, sans-serif; color: #ffbe3d; }

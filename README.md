@@ -4,8 +4,6 @@
 
 > **Herd mentality.**
 
-[![Play Tiny Tarmac 8](play-the-game.svg)](https://tiny-tarmac-8.games.trovster.com)
-
 Honk if you’ve lost a sheep. Collect hay bales, pick up chickens and take a broken tractor to the barn. Mud slows you, and sheep are like traffic: use your horn to scatter them.
 
 Part of the Tiny Tarmac series, after [Tiny Tarmac](https://github.com/trovster/tiny-tarmac), [2](https://github.com/trovster/tiny-tarmac-2) and [3](https://github.com/trovster/tiny-tarmac-3), with the same truck and the same top-down driving.

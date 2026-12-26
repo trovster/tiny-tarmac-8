@@ -1,4 +1,9 @@
-const BAGS = `<g transform="rotate(-5 80 100)"><rect x="14" y="76" width="62" height="44" rx="8" fill="#e8c24a"/><path stroke-width="4" d="M34 78v40M56 78v40"/><rect x="80" y="78" width="62" height="44" rx="8" fill="#e8c24a"/><path stroke-width="4" d="M100 80v40M122 80v40"/><rect x="44" y="26" width="62" height="44" rx="8" fill="#e8c24a"/><path stroke-width="4" d="M64 28v40M86 28v40"/><circle cx="136" cy="94" r="20" fill="#fff"/><circle cx="124" cy="82" r="14" fill="#fff"/><circle cx="146" cy="82" r="13" fill="#fff"/><circle cx="148" cy="104" r="12" fill="#2c2c34"/></g>`
+/** The truck's load: two hay bales, and a sheep standing on top of them. */
+const BAGS = `
+    <path fill="#e8c24a" d="M12 78h58q8 0 8 8v34H4V86q0-8 8-8zM86 78h58q8 0 8 8v34H78V86q0-8 8-8z"/><path stroke-width="4" d="M27 80v38M55 80v38M101 80v38M129 80v38"/>
+    <path fill="#2c2c34" d="M36 48h11v28H36zM54 50h11v26H54zM82 50h11v26H82zM100 48h11v28h-11z"/>
+    <path fill="#f3ead6" d="M34 54q-20 2-20-16q-14-12 0-24q0-20 20-18q12-16 28-6q16-10 28 4q20-2 22 16q14 12 2 26q-2 18-20 16q-12 12-30 4q-18 8-30-2z"/>
+    <path fill="#2c2c34" d="M100 12q-14-4-18 6q8 8 20 4zM102 8q12-10 26 0q12 12 12 24q-2 12-16 10q-20-4-24-18q-2-10 2-16z"/><circle cx="122" cy="20" r="4" fill="#fff" stroke="none"/>`
 const FONT = 'font-family="Barlow, sans-serif" font-weight="900" font-style="italic"'
 /** The truck seen from the side, about 250 × 175, wheels on y = 175. */
 const truck = (load: string) => `
@@ -11,11 +16,11 @@ const truck = (load: string) => `
   </g>`
 const GLYPH = `x="912" y="196" text-anchor="middle" ${FONT} font-size="150" stroke-linejoin="round"`
 /** The 8, and the white border that goes behind it. */
-const THREE = `<text ${GLYPH} fill="#e8c24a" stroke="#26341f" stroke-width="16" paint-order="stroke">8</text>`
+const THREE = `<text ${GLYPH} fill="#ffbe3d" stroke="#26341f" stroke-width="16" paint-order="stroke">8</text>`
 const BORDER = `<text ${GLYPH} fill="#fff" stroke="#fff" stroke-width="50">8</text>`
-/** The app icons: the truck carrying the 3, about 250 × 196, from y = -20: the truck is where Tiny Tarmac's icon has it. */
-export const ICON = truck(`<g transform="translate(-722 -75) scale(.88)">${BORDER}${THREE}</g>`)
-/** The title lockup: road-sign slabs, the truck, and a yellow 3. All but the 3, the suitcases and the tagline is where Tiny Tarmac's logo has it. */
+/** The app icons: the truck carrying the 8, about 250 × 196, from y = -20: the truck is where Tiny Tarmac's icon has it. */
+export const ICON = truck(`<g transform="translate(-722 -75) scale(.88)">${BORDER}${THREE.replace('#26341f', '#26272d')}</g>`)
+/** The title lockup: road-sign slabs, the truck, and the 8. All but the 8, the truck's load and the tagline is where Tiny Tarmac's logo has it. */
 export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 540" role="img" aria-label="Tiny Tarmac 8">
   <g transform="rotate(-3 500 250)">
     <g fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"><path d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/><g transform="translate(560 27)"><path d="M2 40 30-12h70l54 50 50-2 46 66v60H4z"/></g>${BORDER}</g>

@@ -1,6 +1,6 @@
-![Tiny Tarmac 8: Farm Animals](public/assets/img/og-image.jpg)
+![Tiny Tarmac: On the Farm](public/assets/img/og-image.jpg)
 
-# Tiny Tarmac 8
+# Tiny Tarmac: On the Farm
 
 > **Herd mentality.**
 
@@ -20,4 +20,4 @@ npm run build
 npm run artwork      # icons, logo, social card and launch images: see docs/artwork.md
 ```
 
-TypeScript and Vite. When the game is built it will use three.js, as the others do; copy the engine from [Tiny Tarmac 3](https://github.com/trovster/tiny-tarmac-3).
+TypeScript and Vite. When the game is built it will use three.js, as the others do; copy the engine from [Tiny Tarmac: At the Airport](https://github.com/trovster/tiny-tarmac-airport).

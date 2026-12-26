@@ -6,7 +6,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public/assets/startup'
-BG = (0x26, 0x34, 0x1F)
+BG = (0x26, 0x27, 0x2D)
 # (css width, css height, pixel ratio)
 DEVICES = [
     (440, 956, 3), (402, 874, 3), (430, 932, 3), (393, 852, 3), (428, 926, 3), (390, 844, 3),

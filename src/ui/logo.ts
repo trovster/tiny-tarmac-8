@@ -14,17 +14,14 @@ const truck = (load: string) => `
     <path fill="#fff" stroke-width="5" d="M234 108h12v16h-12z"/><path fill="none" stroke-width="5" d="M8 131h142"/>
     <circle cx="48" cy="148" r="24" fill="#2f3138"/><circle cx="196" cy="148" r="24" fill="#2f3138"/><circle cx="48" cy="148" r="8" fill="#f3ead6"/><circle cx="196" cy="148" r="8" fill="#f3ead6"/>
   </g>`
-const GLYPH = `x="912" y="196" text-anchor="middle" ${FONT} font-size="150" stroke-linejoin="round"`
-/** The 8, and the white border that goes behind it. */
-const THREE = `<text ${GLYPH} fill="#ffbe3d" stroke="#26341f" stroke-width="16" paint-order="stroke">8</text>`
-const BORDER = `<text ${GLYPH} fill="#fff" stroke="#fff" stroke-width="50">8</text>`
-/** The app icons: the truck carrying the 8, about 250 × 196, from y = -20: the truck is where Tiny Tarmac's icon has it. */
-export const ICON = truck(`<g transform="translate(-722 -75) scale(.88)">${BORDER}${THREE.replace('#26341f', '#26272d')}</g>`)
-/** The title lockup: road-sign slabs, the truck, and the 8. All but the 8, the truck's load and the tagline is where Tiny Tarmac's logo has it. */
-export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 540" role="img" aria-label="Tiny Tarmac 8">
+/** The app icons: the loaded truck, about 250 × 196, from y = -20: the truck is where Tiny Tarmac's icon has it, and a tall load goes over the top. */
+// The sheep's face and legs are lighter than on the logo, or they would disappear into the background.
+export const ICON = truck(BAGS.replaceAll('#2c2c34', '#69748a'))
+/** The title lockup: road-sign slabs and the truck. All but its load and the tagline is where Tiny Tarmac's logo has it. */
+export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 540" role="img" aria-label="Tiny Tarmac: On the Farm">
   <g transform="rotate(-3 500 250)">
-    <g fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"><path d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/><g transform="translate(560 27)"><path d="M2 40 30-12h70l54 50 50-2 46 66v60H4z"/></g>${BORDER}</g>
-    <path fill="#26341f" d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/>
+    <g fill="#fff" stroke="#fff" stroke-width="34" stroke-linejoin="round"><path d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/><g transform="translate(560 27)"><path d="M2 40 30-12h70l54 50 50-2 46 66v60H4z"/></g></g>
+    <path fill="#26272d" d="M78 66h432l-22 146H56zM52 200h922l-34 224H18z"/>
     <path fill="#34353d" d="M66 372h880l-8 52H18l4-24z"/>
     <g fill="#f3ead6"><path d="M66 392h70l-2 12H64zM186 392h70l-2 12h-70zM306 392h70l-2 12h-70zM426 392h70l-2 12h-70zM546 392h70l-2 12h-70zM666 392h70l-2 12h-70zM786 392h70l-2 12h-70z"/></g>
     <g ${FONT}>
@@ -32,6 +29,5 @@ export const LOGO = `<svg class="logo-art" viewBox="0 -20 1000 540" role="img" a
       <text x="58" y="364" font-size="216" fill="#fff" textLength="872" lengthAdjust="spacingAndGlyphs">TARMAC</text>
     </g>
     <g transform="translate(562 26)">${truck(BAGS)}</g>
-    ${THREE}
-    <text x="500" y="488" text-anchor="middle" ${FONT} font-size="45" fill="#fff" stroke="#26341f" stroke-width="14" stroke-linejoin="round" paint-order="stroke">Herd mentality.</text>
+    <text x="500" y="488" text-anchor="middle" ${FONT} font-size="45" fill="#fff" stroke="#26272d" stroke-width="14" stroke-linejoin="round" paint-order="stroke">Herd mentality.</text>
   </g></svg>`

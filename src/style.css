@@ -2,7 +2,7 @@
 @import '@fontsource/barlow/latin-900-italic.css';
 
 :root {
-  --ink: #26341f; --cream: #fff6e4;
+  --ink: #26272d; --cream: #fff6e4;
   --t: env(safe-area-inset-top, 0px); --r: env(safe-area-inset-right, 0px); --b: env(safe-area-inset-bottom, 0px); --l: env(safe-area-inset-left, 0px);
   font: 700 16px/1.3 Barlow, system-ui, sans-serif; color: var(--cream); background: var(--ink);
 }

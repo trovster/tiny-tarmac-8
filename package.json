@@ -1,0 +1,25 @@
+{
+  "name": "tiny-tarmac-8",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Herd mentality.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "startup": "python3 scripts/startup-images.py > /dev/null",
+    "artwork": "node scripts/brand.mjs && npm run startup"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
+}

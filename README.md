@@ -39,7 +39,7 @@ There are three stars a shift: finish it, beat the bot's time, and lose nothing.
 | Steer | ← → or A D | Pads, bottom left (or a thumbstick, in the pause menu) |
 | Drive / brake and reverse | ↑ ↓ or W S | Pedals, bottom right |
 | Handbrake | Space | Pedal |
-| Horn, to shift sheep | H | The yellow button above the pedals, or hold the screen |
+| Horn, to shift sheep | H, or hold the button or the road | The yellow button above the pedals, or hold the screen |
 | Lights on or off | L | – |
 | Reset to the nearest road | R | Button |
 | Pause / mute | P or Escape / M | Buttons |

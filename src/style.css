@@ -57,7 +57,7 @@ body:not([data-screen=playing]) :is(.hud, .touch-controls), body:not([data-scree
 .tools svg :is(path, circle, rect) { stroke-width: 2.4; }
 
 /* Touch controls */
-body:not(.touch) .touch-controls { display: none; }
+body:not(.touch) .touch-controls :is(.steer, .stick, .pad:not(.horn)) { display: none; } /* the horn is always there to click */
 .pad { display: grid; place-items: center; align-content: center; width: clamp(64px, 13vmin, 112px); height: clamp(64px, 13vmin, 112px); font-size: clamp(28px, 6vmin, 50px); background: #26272db8; border: 3px solid #fff6e4a8; border-radius: 22%; touch-action: none; }
 .pad svg :is(path, circle) { stroke-width: 2.6; }
 .pad span { font-size: clamp(11px, 1.9vmin, 16px); line-height: 1; }
@@ -70,6 +70,7 @@ body:not(.touch) .touch-controls { display: none; }
 .pad.reset { position: absolute; right: calc(var(--gap) + var(--r)); top: calc(var(--gap) * 2 + var(--t) + clamp(44px, 7.4vmin, 60px)); width: clamp(44px, 7.4vmin, 60px); height: clamp(44px, 7.4vmin, 60px); font-size: clamp(20px, 3.4vmin, 28px); }
 /* The horn is the one thing you need here that you don't in the others, so it is yellow, and it jumps when there are sheep in the way. */
 .pad.horn { position: absolute; right: calc(var(--gap) + var(--r)); bottom: calc(var(--gap) * 2.2 + var(--b) + clamp(88px, 18vmin, 150px)); color: var(--ink); background: var(--yellow); border-color: var(--ink); }
+body:not(.touch) .pad.horn { bottom: calc(var(--gap) + var(--b)); } /* no pedals under it */
 .pad.horn.pressed { background: var(--cream); border-color: var(--ink); }
 .sheep .pad.horn:not(.pressed) { animation: honk .5s infinite alternate ease-in-out; box-shadow: 0 0 0 6px #fff6e4c0; }
 @keyframes honk { from { scale: 1; rotate: -4deg; } to { scale: 1.16; rotate: 4deg; } }

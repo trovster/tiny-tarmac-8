@@ -8,7 +8,7 @@
 <br>
 [Find out more](https://games.trovster.com/tiny-tarmac/farm/)
 
-The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) has moved to the country. The hay is still in the fields, the hens have got out and the tractors have broken down. Between you and them are tractors, a milk tanker, a combine harvester, a lot of mud and a great many sheep.
+The truck from [Tiny Tarmac](https://games.trovster.com/tiny-tarmac/) has moved to the country. The hay is still in the fields, the hens have got out and the tractors have broken down. Between you and them are tractors, a milk tanker, a combine harvester, a lot of mud and a great many sheep.
 
 Follow the arrow: white means something to pick up, yellow means somewhere to take it. Stop in the yellow ring. There are three kinds of job.
 

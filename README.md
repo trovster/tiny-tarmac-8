@@ -6,7 +6,7 @@
 
 [![Play Tiny Tarmac: On the Farm](play-the-game.svg)](https://tiny-tarmac-farm.games.trovster.com)
 <br>
-[Find out more](https://games.trovster.com/tiny-tarmac-farm/)
+[Find out more](https://games.trovster.com/tiny-tarmac/farm/)
 
 The truck from [Tiny Tarmac](https://github.com/trovster/tiny-tarmac) has moved to the country. The hay is still in the fields, the hens have got out and the tractors have broken down. Between you and them are tractors, a milk tanker, a combine harvester, a lot of mud and a great many sheep.
 
